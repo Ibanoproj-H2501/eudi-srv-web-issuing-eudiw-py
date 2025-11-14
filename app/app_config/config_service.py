@@ -33,8 +33,8 @@ import os
 class ConfService:
     # ------------------------------------------------------------------------------------------------
     # PID issuer service URL
-    service_url = os.getenv("SERVICE_URL", "https://issuer.eudiw.dev/")
-    # service_url = "https://127.0.0.1:5000/"
+    # service_url = os.getenv("SERVICE_URL", "https://issuer.eudiw.dev/")
+    service_url = "https://bpissuer.dev:5000/"
 
     wallet_test_url = os.getenv("WALLET_TEST_URL", "https://tester.issuer.eudiw.dev/")
 
@@ -47,9 +47,11 @@ class ConfService:
     )
 
     # ---------------------------------------------------------------------------
-    trusted_CAs_path = os.getenv("TRUSTED_CAS_PATH", "/etc/eudiw/pid-issuer-dev/cert/")
+    # trusted_CAs_path = os.getenv("TRUSTED_CAS_PATH", "/etc/eudiw/pid-issuer-dev/cert/")
+    trusted_CAs_path = os.getenv("TRUSTED_CAS_PATH", "/etc/eudiw/pid-issuer/cert/")
 
-    privKey_path = os.getenv("PRIVKEY_PATH", "/etc/eudiw/pid-issuer-dev/privKey/")
+    # privKey_path = os.getenv("PRIVKEY_PATH", "/etc/eudiw/pid-issuer-dev/privKey/")
+    privKey_path = os.getenv("PRIVKEY_PATH", "/etc/eudiw/pid-issuer/privKey/")
 
     # ------------------------------------------------------------------------------------------------
     # eIDAS Node base href (used in lightrequest)
@@ -81,7 +83,7 @@ class ConfService:
 
     OpenID_first_endpoint = service_url + "verify/user"
     # OpenID_first_endpoint = "https://preprod.issuer.eudiw.dev:4443/verify/user"
-    # OpenID_first_endpoint = "https://127.0.0.1:5000/verify/user"
+    # OpenID_first_endpoint = "https://bpissuer.dev:5000/verify/user"
 
     # Deferred endpoint expiry time (minutes)
     deffered_expiry = 60

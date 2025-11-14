@@ -203,3 +203,11 @@ app/tests/output.xml
 app/tests/output.xml
 app/tests/report.html
 log
+.idea
+/config_secrets/cert.pem
+/config_secrets/config_secrets.py
+/config_secrets/key.pem
+/nonce_rsa2048.pem
+/pid-issuer/privKey/PID-DS-0001_UT.pem
+/pid-issuer/cert/PID-DS-0801_UT_cert.der
+/pid-issuer/cert/PIDIssuerCAUT01.pem
