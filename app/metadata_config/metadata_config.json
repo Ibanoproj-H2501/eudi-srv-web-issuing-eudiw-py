@@ -1,9 +1,6 @@
 {
   "credential_issuer": "https://bpissuer.dev",
   "credential_endpoint": "https://bpissuer.dev/credential",
-  "notification_endpoint": "https://bpissuer.dev/notification",
-  "deferred_credential_endpoint": "https://bpissuer.dev/deferred_credential",
-  "nonce_endpoint":"https://bpissuer.dev/nonce",
   "batch_credential_issuance": {
       "batch_size": 100
     },
@@ -26,12 +23,12 @@
   },
   "display": [
     {
-    "name": "Digital Credentials Issuer",
-    "locale": "en",
-    "logo": {
-        "uri": "https://bpissuer.dev/ic-logo.png",
-        "alt_text": "EU Digital Identity Wallet Logo"
-    }
+      "name": "Digital Credentials Issuer",
+      "locale": "en",
+      "logo": {
+          "uri": "https://bpissuer.dev/ic-logo.png",
+          "alt_text": "EU Digital Identity Wallet Logo"
+      }
     }
   ],
   "credential_configurations_supported": {

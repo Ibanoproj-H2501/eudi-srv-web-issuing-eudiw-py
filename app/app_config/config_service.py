@@ -39,7 +39,8 @@ class ConfService:
     wallet_test_url = os.getenv("WALLET_TEST_URL", "https://tester.issuer.eudiw.dev/")
 
     revocation_service_url = os.getenv(
-        "REVOCATION_SERVICE_URL", "https://issuer.eudiw.dev/token_status_list/take"
+        # "REVOCATION_SERVICE_URL", "https://issuer.eudiw.dev/token_status_list/take"
+        "REVOCATION_SERVICE_URL", "https://bpissuer.dev:5000/token_status_list/take"
     )
 
     revoke_service_url = os.getenv(
